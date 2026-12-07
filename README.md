@@ -71,7 +71,7 @@ You can also use the **Live Server** extension in VS Code for auto-reload while 
 ## Customize It
 
 1. Change your name, role, email and location in the `profile` and `contact` blocks of `index.html`.
-2. Replace `PNGs/profile.png` with your own photo.
+2. Update the `#profilePhoto` image URL in `index.html` with your own photo.
 3. Update the social links in the `social` block.
 4. To add a project, copy one `project` block inside `#portfolio`, then change the link, image, title, description and tags.
 
