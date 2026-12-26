@@ -38,8 +38,8 @@ This is my personal portfolio website. It has a fixed sidebar with my profile an
 
 | Project | Description | Tech | Link |
 |---|---|---|---|
-| **Productivity Website (NexOS)** | A website to manage tasks and improve productivity | HTML, CSS, JavaScript, Node.js, Express, MongoDB | [Live](https://ai-aqit.onrender.com/) |
-| **Kartik Maas** | A 30-day daily practice tracker with login and progress analysis | HTML, CSS, JavaScript, Node.js, Express, MongoDB | [Live](https://kartik-maas.onrender.com/) |
+| **NexOS** | Productivity workspace with Kanban, timeblocking, focus timer, 52-week habit heatmaps, Study Studio & NexAI | HTML, CSS, JavaScript, Node.js, Express, MongoDB | [Live](https://ai-aqit.onrender.com/) |
+| **Kartik Maas** | A 30-day Damodar Vows tracker built for ISKCON with reminders, login and analytics | HTML, CSS, JavaScript, Node.js, Express, MongoDB | [Live](https://kartik-maas.onrender.com/) |
 | **Jan Samadhan** | A community platform to report local issues, with AI help using the Gemini API | React, Node.js, Express, MongoDB, Tailwind CSS | [Live](https://jana-samadhan.vercel.app/) |
 | **MERN Practice** | MERN stack exercises, daily class learnings and deployments | HTML, CSS | [Live](https://abhayyadav0090.github.io/MERN-Practice/) |
 | **Simple Portfolio** | A basic portfolio to show skills and projects | HTML, CSS | [Live](https://abhayyadav0090.github.io/portfolio2/) |
