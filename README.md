@@ -6,7 +6,7 @@ A clean, responsive personal portfolio to showcase my skills, education and proj
 
 [![Live Demo](https://img.shields.io/badge/Live-Demo-2ea44f?style=for-the-badge&logo=githubpages&logoColor=white)](https://abhayyadav0090.github.io/portfolio2/)
 [![GitHub](https://img.shields.io/badge/GitHub-abhayyadav0090-181717?style=for-the-badge&logo=github)](https://github.com/abhayyadav0090)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Abhay%20Yadav-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/abhay-yadav-6923742b5)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Abhay%20Yadav-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/abhayyadav19955/)
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
@@ -86,7 +86,7 @@ The site is hosted on **GitHub Pages**:
 ## Contact
 
 - Email: [abhayyadav19955@gmail.com](mailto:abhayyadav19955@gmail.com)
-- LinkedIn: [Abhay Yadav](https://www.linkedin.com/in/abhay-yadav-6923742b5)
+- LinkedIn: [Abhay Yadav](https://www.linkedin.com/in/abhayyadav19955/)
 - GitHub: [@abhayyadav0090](https://github.com/abhayyadav0090)
 - Codolio: [Abhayyadav0090](https://codolio.com/profile/Abhayyadav0090)
 
